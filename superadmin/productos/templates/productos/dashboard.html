@@ -1,0 +1,18 @@
+<h1>Dashboard</h1>
+<p>Total Ventas: {{ total_ventas }}</p>
+
+<h2>Stock Crítico</h2>
+<ul>
+{% for p in productos_stock_critico %}
+    <li>{{ p.nombre }} - {{ p.stock }}</li>
+{% empty %}
+    <li>Todo en stock</li>
+{% endfor %}
+</ul>
+
+<h2>Top Productos</h2>
+<ul>
+{% for p in top_productos %}
+    <li>{{ p.nombre }} - {{ p.stock }}</li>
+{% endfor %}
+</ul>
